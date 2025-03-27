@@ -36,7 +36,6 @@ _Updated: 27 March 2025_
 ### Later
 
 * Improve code modularity
-* Integrations with other systems
 * Search improvements
 * Review standards and AtoM
 

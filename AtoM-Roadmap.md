@@ -17,7 +17,7 @@ This section of the roadmap articulates the upcoming problems to scope and is al
 
 **_Later Category_**
 
-The Later work characterises our long-term goals for AtoM. They are things we would like to tackle, but the research to better understand the problem has not been done. Sometimes the work in Later is broad in scope, ready to be broken into smaller, viable tasks. There is no time limit to things residing in the Later category.
+The Later work characterises our long-term goals for AtoM. They are things we would like to tackle, but the research to better understand the problem has not been done. Sometimes the work in Later is broad in scope, ready to be broken into smaller, viable tasks. There is no time limit to how long things reside in the Later category.
 
 # AtoM Roadmap
 _Updated: 27 March 2025_

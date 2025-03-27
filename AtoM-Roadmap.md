@@ -29,14 +29,17 @@ If you want to open a new issue or contribute code, please read our [contributin
 Developing a feature or tackling a bug and you want to add it to the roadmap? Open an issue or you can contact us at [contributors@artefactual.com](mailto:contributors@artefactual.com). 
 
 ## AtoM Roadmap
+_Updated: 27 March 2025_
 
 ### Now
+
 * 2.10 release - [see milestone](https://github.com/artefactual/atom/milestone/14)
   * Improvement to Related Materials field ([#1900](https://github.com/artefactual/atom/pull/1900)) - community contribution
   * Hide hidden elements in public EAD
 
 ### Next 
 
+* 2.11 planning
 * Improved theme handling
 
 ### Later

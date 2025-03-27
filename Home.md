@@ -8,7 +8,7 @@ This wiki is for the AtoM project. You can find the current product Roadmap here
 2. You can tackle an open issue and we have tagged some [good first issues](https://github.com/artefactual/atom/contribute).
 3. We currently do not have a feature wishlist, but you can share your ideas for new features in the user forum.
 
-If you want to open a new issue or contribute code, please read our [contributing guidelines ](https://github.com/artefactual/atom/blob/9a278ddd93b679f5fc76722a4c35d2a616996277/CONTRIBUTING.md)for more information. You can also consult the [Contributors portal](https://contributors.artefactual.com/index.html).
+If you want to open a new issue or contribute code, please read our [contributing guidelines ](https://github.com/artefactual/atom/blob/9a278ddd93b679f5fc76722a4c35d2a616996277/CONTRIBUTING.md) for more information. You can also consult the [Contributors portal](https://contributors.artefactual.com/index.html).
 
 Developing a feature or tackling a bug and you want to add it to the roadmap? Open an issue or you can contact us at [contributors@artefactual.com](mailto:contributors@artefactual.com). 
 

@@ -1,6 +1,6 @@
 # Welcome to the Access to Memory (AtoM) wiki!
 
-This wiki is for the AtoM project. You can find the current product Roadmap here.
+This wiki is for the AtoM project. You can find the current product Roadmap [here](https://github.com/artefactual/atom/wiki/AtoM-Roadmap).
 
 ## How to get involved
 

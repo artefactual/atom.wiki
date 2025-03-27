@@ -30,7 +30,7 @@ _Updated: 27 March 2025_
 
 ### Next 
 
-* 2.11 planning
+* 2.11 release planning
 * Improved theme handling
 
 ### Later

@@ -1,5 +1,5 @@
 
-## About the roadmap
+# About the roadmap
 
 We utilise the Now-Next-Later format to express our current and future work on AtoM. This allows us to communicate our work openly, while maintaining flexibility and the ability to make new discoveries to support the project. Rather than being time bound, we acknowledge the complexity of software development and the need to be innovative and product led.
 
@@ -19,7 +19,7 @@ This section of the roadmap articulates the upcoming problems to scope and is al
 
 The Later work characterises our long-term goals for AtoM. They are things we would like to tackle, but the research to better understand the problem has not been done. Sometimes the work in Later is broad in scope, ready to be broken into smaller, viable tasks. There is no time limit to things residing in the Later category.
 
-## AtoM Roadmap
+# AtoM Roadmap
 _Updated: 27 March 2025_
 
 ### Now

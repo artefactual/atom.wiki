@@ -21,8 +21,8 @@ _Updated: 4 April 2025_
   * Remove support for BootStrap 2.x
   * Hide hidden elements in public EAD
   * Improvement to Related Materials field (PR [#1900](https://github.com/artefactual/atom/pull/1900)) - community contribution
-  * Fix ImageMagick Warnings (PR [#1970] (https://github.com/artefactual/atom/pull/1970)) - community contribution
-  * Fix identifier matching errors (PR [#1860] (https://github.com/artefactual/atom/pull/1860)) - community contribution
+  * Fix ImageMagick Warnings (PR [#1970](https://github.com/artefactual/atom/pull/1970)) - community contribution
+  * Fix identifier matching errors (PR [#1860](https://github.com/artefactual/atom/pull/1860)) - community contribution
 
 > [!IMPORTANT]
 > If your theme is still set to BS 2.x, you will need to upgrade it to BS 5.x before upgrading to 2.10

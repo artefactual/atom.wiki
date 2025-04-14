@@ -16,12 +16,16 @@ _Updated: 14 April 2025_
 
 ### Now
 
-* [2.9.1 release](https://github.com/artefactual/atom/milestone/15)
+* 2.9.1 release - [see milestone](https://github.com/artefactual/atom/milestone/15)
+  * Fix identifier searching - [issue #1977](https://github.com/artefactual/atom/issues/1977)
+  * Fix escaping double quotes with Markdown - [issue #1964](https://github.com/artefactual/atom/issues/1964)
+  * Improvement to Related Materials field (PR [#1900](https://github.com/artefactual/atom/pull/1900)) - community contribution
+  * Address high memory usage in tools:rename-slug (PR [#1973](https://github.com/artefactual/atom/pull/1973)) - community contributon
+  * Re-encode AV Files Only when Necessary (PR [#1926](https://github.com/artefactual/atom/pull/1926)) - community contribution
 * 2.10 release - [see milestone](https://github.com/artefactual/atom/milestone/14)
   * upgrade ElasticSearch
   * Remove support for BootStrap 2.x
   * Hide hidden elements in public EAD
-  * Improvement to Related Materials field (PR [#1900](https://github.com/artefactual/atom/pull/1900)) - community contribution
   * Fix ImageMagick Warnings (PR [#1970](https://github.com/artefactual/atom/pull/1970)) - community contribution
   * Fix identifier matching errors (PR [#1860](https://github.com/artefactual/atom/pull/1860)) - community contribution
 

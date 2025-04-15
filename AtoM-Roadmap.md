@@ -25,7 +25,6 @@ _Updated: 15 April 2025_
   * Address high memory usage in tools:rename-slug (PR [#1973](https://github.com/artefactual/atom/pull/1973)) - community contribution
   * Re-encode AV Files Only when Necessary (PR [#1926](https://github.com/artefactual/atom/pull/1926)) - community contribution
   * Fix ImageMagick Warnings (PR [#1970](https://github.com/artefactual/atom/pull/1970)) - community contribution
-  * Fix identifier matching errors (PR [#1860](https://github.com/artefactual/atom/pull/1860)) - community contribution
 * 2.10 release - [see milestone](https://github.com/artefactual/atom/milestone/14)
   * upgrade ElasticSearch
   * Remove support for BootStrap 2.x

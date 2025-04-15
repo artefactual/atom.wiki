@@ -12,22 +12,23 @@ The [Next](https://github.com/artefactual/atom/wiki/AtoM-Roadmap/#next) section 
 The [Later](https://github.com/artefactual/atom/wiki/AtoM-Roadmap/#later) work characterises our long-term goals for AtoM. They are things we would like to tackle, but the research to better understand the problem has not been done. Sometimes the work in Later is broad in scope, ready to be broken into smaller, viable tasks. There is no time limit to things residing in the Later category. 
 
 # AtoM Roadmap
-_Updated: 14 April 2025_
+_Updated: 15 April 2025_
 
 ### Now
 
 * 2.9.1 release - [see milestone](https://github.com/artefactual/atom/milestone/15)
   * Fix identifier searching - [issue #1977](https://github.com/artefactual/atom/issues/1977)
   * Fix escaping double quotes with Markdown - [issue #1964](https://github.com/artefactual/atom/issues/1964)
+  * Hide hidden elements in public EAD - [issue #1879](https://github.com/artefactual/atom/issues/1879)
+  * Add js challenge for human verification (PR [#1962](https://github.com/artefactual/atom/pull/1962))
   * Improvement to Related Materials field (PR [#1900](https://github.com/artefactual/atom/pull/1900)) - community contribution
-  * Address high memory usage in tools:rename-slug (PR [#1973](https://github.com/artefactual/atom/pull/1973)) - community contributon
+  * Address high memory usage in tools:rename-slug (PR [#1973](https://github.com/artefactual/atom/pull/1973)) - community contribution
   * Re-encode AV Files Only when Necessary (PR [#1926](https://github.com/artefactual/atom/pull/1926)) - community contribution
+  * Fix ImageMagick Warnings (PR [#1970](https://github.com/artefactual/atom/pull/1970)) - community contribution
+  * Fix identifier matching errors (PR [#1860](https://github.com/artefactual/atom/pull/1860)) - community contribution
 * 2.10 release - [see milestone](https://github.com/artefactual/atom/milestone/14)
   * upgrade ElasticSearch
   * Remove support for BootStrap 2.x
-  * Hide hidden elements in public EAD
-  * Fix ImageMagick Warnings (PR [#1970](https://github.com/artefactual/atom/pull/1970)) - community contribution
-  * Fix identifier matching errors (PR [#1860](https://github.com/artefactual/atom/pull/1860)) - community contribution
 
 > [!IMPORTANT]
 > If your theme is still set to BS 2.x, you will need to upgrade it to BS 5.x before upgrading to 2.10

@@ -12,13 +12,14 @@ The [Next](https://github.com/artefactual/atom/wiki/AtoM-Roadmap/#next) section 
 The [Later](https://github.com/artefactual/atom/wiki/AtoM-Roadmap/#later) work characterises our long-term goals for AtoM. They are things we would like to tackle, but the research to better understand the problem has not been done. Sometimes the work in Later is broad in scope, ready to be broken into smaller, viable tasks. There is no time limit to things residing in the Later category. 
 
 # AtoM Roadmap
-_Updated: 13 May 2025_
+_Updated: 22 May 2025_
 
 ### Now
 
 * 2.10 release - [see milestone](https://github.com/artefactual/atom/milestone/14)
   * upgrade ElasticSearch
   * Remove support for BootStrap 2.x
+  * Some CSV validation improvements
 
 > [!IMPORTANT]
 > If your theme is still set to BS 2.x, you will need to upgrade it to BS 5.x before upgrading to 2.10

@@ -12,14 +12,14 @@ The [Next](https://github.com/artefactual/atom/wiki/AtoM-Roadmap/#next) section 
 The [Later](https://github.com/artefactual/atom/wiki/AtoM-Roadmap/#later) work characterises our long-term goals for AtoM. They are things we would like to tackle, but the research to better understand the problem has not been done. Sometimes the work in Later is broad in scope, ready to be broken into smaller, viable tasks. There is no time limit to things residing in the Later category. 
 
 # AtoM Roadmap
-_Updated: 10 June 2025_
+_Updated: 16 June 2025_
 
 ### Now
 
 * 2.9.2 release - milestone pending
   * Browse page missing information in other languages, [issue #2050](https://github.com/artefactual/atom/issues/2050)
 * 2.10 release - [see milestone](https://github.com/artefactual/atom/milestone/14)
-  * upgrade ElasticSearch
+  * upgrade ElasticSearch to 7.10 (before license change)
   * Remove support for BootStrap 2.x
   * Some CSV validation improvements
   * Add days to deletion to clipboard save message, [PR#2022](https://github.com/artefactual/atom/pull/2022) - community contribution
@@ -31,9 +31,10 @@ _Updated: 10 June 2025_
 ### Next 
 
 * 2.11 release planning
+  * Upgrade ElasticSearch to 8.x
 * CSV validator updates
 * propel upgrade and further dependency upgrades
-* investigate display of right to left languages
+* Support for the display of right to left languages (e.g. Arabic)
 
 ### Later
 

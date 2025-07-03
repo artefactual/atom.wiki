@@ -4,7 +4,7 @@ This wiki is for the AtoM project. You can find the current product Roadmap [her
 
 There are also pages for our contributor community initiatives: 
 * [Community Development Meetings](https://github.com/artefactual/atom/wiki/Community-Development-Meetings)
-* [Contributor Gatherings](example.com)
+* [Contributor Gatherings](https://github.com/artefactual/atom/wiki/Contributor-Gatherings)
 
 ## How to get involved
 

@@ -11,8 +11,8 @@ If you would like to attend a future Gathering, or get more information, please 
 _TBC_
 
 ## Previous Gatherings
-June 2025
+[June 2025](https://docs.google.com/document/d/15nJyh-YQ0lN30wp6k3xhboC4gHJMpVGVRM8_WD7TbyY/edit?usp=sharing)
 
-February 2025
+[February 2025](https://docs.google.com/document/d/1RRFjyUF3KajeTuW-uBi1RkNcsGm2O2Nzrc2iq0nrXU8/edit?usp=sharing)
 
 August 2024

@@ -18,8 +18,10 @@ _Updated: 3 July 2025_
 
 * 2.10 release - [see milestone](https://github.com/artefactual/atom/milestone/14)
   * upgrade [Elasticsearch to 7.10](https://github.com/artefactual/atom/issues/2056) (before license change)
-  * Remove support for BootStrap 2.x
+  * [Remove support for BootStrap 2.x](https://github.com/artefactual/atom/issues/2065)
   * Some CSV validation improvements
+  * [Enable mouse scrolling for image carousel](https://github.com/artefactual/atom/pull/2082)
+  * Support for the display of [right to left languages](https://github.com/artefactual/atom/issues/2067) (e.g. Arabic)
 
 > [!IMPORTANT]
 > If your theme is still set to BS 2.x, you will need to upgrade it to BS 5.x before upgrading to 2.10
@@ -30,7 +32,6 @@ _Updated: 3 July 2025_
   * Upgrade Elasticsearch to 8.16+
 * CSV validator updates
 * propel upgrade and further dependency upgrades
-* Support for the display of right to left languages (e.g. Arabic)
 
 ### Later
 

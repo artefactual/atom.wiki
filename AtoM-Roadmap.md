@@ -12,7 +12,7 @@ The [Next](https://github.com/artefactual/atom/wiki/AtoM-Roadmap/#next) section 
 The [Later](https://github.com/artefactual/atom/wiki/AtoM-Roadmap/#later) work characterises our long-term goals for AtoM. They are things we would like to tackle, but the research to better understand the problem has not been done. Sometimes the work in Later is broad in scope, ready to be broken into smaller, viable tasks. There is no time limit to things residing in the Later category. 
 
 # AtoM Roadmap
-_Updated: 3 July 2025_
+_Updated: 14 July 2025_
 
 ### Now
 

@@ -22,6 +22,8 @@ _Updated: 14 July 2025_
   * Some CSV validation improvements
   * [Enable mouse scrolling for image carousel](https://github.com/artefactual/atom/pull/2082)
   * Support for the display of [right to left languages](https://github.com/artefactual/atom/issues/2067) (e.g. Arabic)
+  * [Accessibility improvements for PDF finding aids](https://github.com/artefactual/atom/pull/2102) -- community contribution
+  * [Add Accession export via the Clipboard](https://github.com/artefactual/atom/pull/2101) -- community contribution
 
 > [!IMPORTANT]
 > If your theme is still set to BS 2.x, you will need to upgrade it to BS 5.x before upgrading to 2.10

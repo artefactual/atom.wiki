@@ -5,6 +5,8 @@ Artefactual maintainers and contributors report on current release work and refl
 Currently, we are beta-testing these meetings with selected active contributors. Meeting minutes will be made available publicly following the meeting. If you are interested in contributing to the AtoM project and would like to attend a future meeting, please contact the Community Team at [contributors@artefactual.com](mailto:contributors@artefactual.com). 
 
 ## Past meeting minutes
+2025-09-20 - meeting cancelled, no minutes
+
 [2025-08-21](https://docs.google.com/document/d/1F5omoM4sfKrZEePVjcnTiaTn80UFPI3wNq91i-piDVE/edit?usp=sharing)
 
 [2025-07-17](https://docs.google.com/document/d/1RRCPsCqtSMU-2JxhXs2L_G-y-_4mSW35ZmAIo9mp6VA/edit?usp=sharing)

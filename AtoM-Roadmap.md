@@ -12,29 +12,24 @@ The [Next](https://github.com/artefactual/atom/wiki/AtoM-Roadmap/#next) section 
 The [Later](https://github.com/artefactual/atom/wiki/AtoM-Roadmap/#later) work characterises our long-term goals for AtoM. They are things we would like to tackle, but the research to better understand the problem has not been done. Sometimes the work in Later is broad in scope, ready to be broken into smaller, viable tasks. There is no time limit to things residing in the Later category. 
 
 # AtoM Roadmap
-_Updated: 15 September 2025_
+_Updated: 29 September 2025_
 
 ### Now
 
-* 2.10 release - [see milestone](https://github.com/artefactual/atom/milestone/14)
-  * upgrade [Elasticsearch to 7.10](https://github.com/artefactual/atom/issues/2056) (before license change)
-  * [Remove support for BootStrap 2.x](https://github.com/artefactual/atom/issues/2065)
-  * Some CSV validation improvements
-  * [Enable mouse scrolling for image carousel](https://github.com/artefactual/atom/pull/2082)
-  * Support for the display of [right to left languages](https://github.com/artefactual/atom/issues/2067) (e.g. Arabic)
-  * Exclude hidden elements from [finding aids](https://github.com/artefactual/atom/pull/2060)
-  * [Accessibility improvements for PDF finding aids](https://github.com/artefactual/atom/pull/2102) -- community contribution
-  * [Add Accession export via the Clipboard](https://github.com/artefactual/atom/pull/2101) -- community contribution
-
 > [!IMPORTANT]
-> If your theme is still set to BS 2.x, you will need to upgrade it to BS 5.x before upgrading to 2.10
+> Version 2.10 has now been released. If your theme is still set to BS 2.x, you will need to upgrade it to BS 5.x before upgrading to 2.10.
+
+* 2.11 release planning - milestone pending
+  * Upgrade Elasticsearch to 8.16+
+  * CSV validator updates
+  * propel upgrade and further dependency upgrades
+
+* potential point releases (TBC)
 
 ### Next 
 
-* 2.11 release planning
-  * Upgrade Elasticsearch to 8.16+
-* CSV validator updates
-* propel upgrade and further dependency upgrades
+* 2.12 release planning
+
 
 ### Later
 

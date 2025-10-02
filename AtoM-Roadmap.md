@@ -24,7 +24,7 @@ _Updated: 29 September 2025_
   * CSV validator updates
   * propel upgrade and further dependency upgrades
 
-* potential point releases (TBC)
+* 2.10.1 release - [view milestone](https://github.com/artefactual/atom/milestone/17)
 
 ### Next 
 

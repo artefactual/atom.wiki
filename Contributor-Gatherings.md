@@ -8,7 +8,7 @@ If you would like to attend a future Gathering, or get more information, please 
 
 ## Next Gathering
 
-Tuesday, 18 November 2025 (more details to follow)
+Tuesday, 18 November 2025 - [see schedule](https://docs.google.com/document/d/1Ly8gdG8Hw2-5VvJomENIULKT7YnONnnocrx4p5Gk25k/edit?usp=sharing) for details
 
 ## Previous Gatherings
 [June 2025](https://docs.google.com/document/d/15nJyh-YQ0lN30wp6k3xhboC4gHJMpVGVRM8_WD7TbyY/edit?usp=sharing)

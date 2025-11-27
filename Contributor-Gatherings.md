@@ -8,9 +8,11 @@ If you would like to attend a future Gathering, or get more information, please 
 
 ## Next Gathering
 
-Tuesday, 18 November 2025 - [see schedule](https://docs.google.com/document/d/1Ly8gdG8Hw2-5VvJomENIULKT7YnONnnocrx4p5Gk25k/edit?usp=sharing) for details
+TBC - May 2026
 
 ## Previous Gatherings
+[November 2025](https://docs.google.com/document/d/1drPWoyPQjCwjEKbGpbUKxvzw3jKGje_emtw3iEoJEkA/edit?usp=sharing)
+
 [June 2025](https://docs.google.com/document/d/15nJyh-YQ0lN30wp6k3xhboC4gHJMpVGVRM8_WD7TbyY/edit?usp=sharing)
 
 [February 2025](https://docs.google.com/document/d/1RRFjyUF3KajeTuW-uBi1RkNcsGm2O2Nzrc2iq0nrXU8/edit?usp=sharing)

@@ -16,28 +16,32 @@ _Updated: 11 November 2025_
 
 ### Now
 
-> [!IMPORTANT]
-> Version 2.10 has now been released. If your theme is still set to BS 2.x, you will need to upgrade it to BS 5.x before upgrading to 2.10.
-
-* 2.10.1 release - [view milestone](https://github.com/artefactual/atom/milestone/17)
-  * [Fix PHP error in QubitLimitIp](https://github.com/artefactual/atom/pull/2215) - community reported issue
-  * [Add archival descriptions to clipboard from physical storage view](https://github.com/artefactual/atom/issues/2205) - community contribution
-  * [Fix export bulk csv](https://github.com/artefactual/atom/pull/2184) - community contribution
-  * [Allow YYYY for acquisition date](https://github.com/artefactual/atom/pull/2204) 
-
-* 2.11 release planning - milestone pending
+* 2.11 release - milestone pending
   * Upgrade Elasticsearch to 8.16+
-  * CSV validator updates
-  * propel upgrade and further dependency upgrades
+  * Update [Sass](https://sass-lang.com/)
+  * Upgrade to latest Bootstrap 5 version
+  * Update [Phing](https://github.com/phingofficial/phing)
+  * Extension improvements
+* Getting started guide for contributors
 
 ### Next 
 
-* 2.12 release planning
+* 2.12 release planning 
+  * Update PHP version
+* Bot blocking evaluation
+* Add logout warning
+* Treeview sorting improvements
+* Ability to attach digital objects to non IO objects
+* Search module independence
+* Improve upgrading process
 
 
 ### Later
 
-* Improve code modularity
-* Search improvements
-* Review standards and AtoM
+* Identify and implement reporting improvements
+* Propel update
+* Product evaluation for overlapping functionalities  
+* Investigate front end and back end code separation
+
+
 

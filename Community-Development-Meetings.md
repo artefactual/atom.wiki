@@ -15,7 +15,7 @@ If you have any questions about a community development meeting, please contact 
 
 ## 2026 Meeting Schedule
 
-**Thursday, 22 January 2026** at 8:30am Pacific Time
+**Thursday, 15 January 2026** at 8:30am Pacific Time
 
 **Thursday, 19 February 2026** at 8:30am Pacific Time
 

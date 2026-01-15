@@ -15,8 +15,6 @@ If you have any questions about a community development meeting, please contact 
 
 ## 2026 Meeting Schedule
 
-**Thursday, 15 January 2026** at 8:30am Pacific Time
-
 **Thursday, 19 February 2026** at 8:30am Pacific Time
 
 **Thursday, 19 March 2026** at 8:30am Pacific Time
@@ -25,7 +23,6 @@ If you have any questions about a community development meeting, please contact 
 
 1. Welcome 
     * Announcements
-    * Roadmap update
 2. Round robin
     * Everyone is invited to share the following:
     * What they are working on
@@ -44,6 +41,8 @@ If you have any questions about a community development meeting, please contact 
 
 
 ## Past meeting minutes
+[2026-01-15](https://docs.google.com/document/d/1BkTa19fiuA51ZYkO-elrkd95Qdz6GQQecaQnzlZotf8/edit?usp=sharing)
+
 [2025-11-20](https://docs.google.com/document/d/18PUmnzS0OQvcAt-4KZgNdECGfuKPWgKalxQQba4WQAo/edit?usp=sharing)
 
 [2025-10-16](https://docs.google.com/document/d/1oGdmnEgscTEqZc2sFSY-SmAhOcU7Em7BRlNyxqb0fwQ/edit?usp=sharing)

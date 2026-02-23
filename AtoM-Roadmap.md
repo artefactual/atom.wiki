@@ -12,23 +12,26 @@ The [Next](https://github.com/artefactual/atom/wiki/AtoM-Roadmap/#next) section 
 The [Later](https://github.com/artefactual/atom/wiki/AtoM-Roadmap/#later) work characterises our long-term goals for AtoM. They are things we would like to tackle, but the research to better understand the problem has not been done. Sometimes the work in Later is broad in scope, ready to be broken into smaller, viable tasks. There is no time limit to things residing in the Later category. 
 
 # AtoM Roadmap
-_Updated: 10 December 2025_
+_Updated: 23 February 2026_
 
 ### Now
 
 * 2.11 release - milestone pending
   * Upgrade Elasticsearch to 8.16+
+  * Upgrade [MySQL](https://github.com/artefactual/atom/issues/2297)
+  * Add facet filters to [Accessions browse](https://github.com/artefactual/atom/pull/2207) - community contribution
+  * Add to physical object type and location to [box label reports](https://github.com/artefactual/atom/pull/2274) - community contribution
   * Update [Sass](https://sass-lang.com/)
   * Upgrade to latest Bootstrap 5 version
   * Update [Phing](https://github.com/phingofficial/phing)
   * Extension improvements
-  * Add APIs for create, delete, update
 * Getting started guide for contributors
 
 ### Next 
 
 * 2.12 release planning 
   * Update PHP version
+* Add APIs for create, delete, update
 * Bot blocking evaluation
 * Add logout warning
 * Treeview sorting improvements

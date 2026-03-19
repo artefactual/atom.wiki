@@ -15,7 +15,7 @@ If you have any questions about a community development meeting, please contact 
 
 ## 2026 Meeting Schedule
 
-**Thursday, 19 March 2026** at 8:30am Pacific Time
+**Meetings from April 2026 onwards to be announced soon**
 
 ### Meeting agenda
 
@@ -39,6 +39,8 @@ If you have any questions about a community development meeting, please contact 
 
 
 ## Past meeting minutes
+[2026-03-19](https://docs.google.com/document/d/1SNTNgsi4LKFZas5RWzOJAZaUsE1NIqWjx3J1xudSwv8/edit?usp=sharing)
+
 [2026-02-19](https://docs.google.com/document/d/1J8LLna3Zjmyawfd__DQAofyaLAuwxyaAhL_wDrhkNUE/edit?usp=sharing)
 
 [2026-01-15](https://docs.google.com/document/d/1BkTa19fiuA51ZYkO-elrkd95Qdz6GQQecaQnzlZotf8/edit?usp=sharing)

@@ -16,7 +16,7 @@ _Updated: 19 March 2026_
 
 ### Now
 
-* 2.11 release - milestone pending
+* 2.11 release - [milestone](https://github.com/artefactual/atom/milestone/18)
   * Upgrade Elasticsearch to 8.16+
   * Upgrade [MySQL](https://github.com/artefactual/atom/issues/2297)
   * Add facet filters to [Accessions browse](https://github.com/artefactual/atom/pull/2207) - community contribution

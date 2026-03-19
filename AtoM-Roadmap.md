@@ -12,7 +12,7 @@ The [Next](https://github.com/artefactual/atom/wiki/AtoM-Roadmap/#next) section 
 The [Later](https://github.com/artefactual/atom/wiki/AtoM-Roadmap/#later) work characterises our long-term goals for AtoM. They are things we would like to tackle, but the research to better understand the problem has not been done. Sometimes the work in Later is broad in scope, ready to be broken into smaller, viable tasks. There is no time limit to things residing in the Later category. 
 
 # AtoM Roadmap
-_Updated: 23 February 2026_
+_Updated: 19 March 2026_
 
 ### Now
 
@@ -21,11 +21,13 @@ _Updated: 23 February 2026_
   * Upgrade [MySQL](https://github.com/artefactual/atom/issues/2297)
   * Add facet filters to [Accessions browse](https://github.com/artefactual/atom/pull/2207) - community contribution
   * Add to physical object type and location to [box label reports](https://github.com/artefactual/atom/pull/2274) - community contribution
+  * [Add Genre to autocomplete search results](https://github.com/artefactual/atom/issues/2292)
+  * [Improve nested set build performance](https://github.com/artefactual/atom/pull/2273) - community contribution
   * Update [Sass](https://sass-lang.com/)
   * Upgrade to latest Bootstrap 5 version
   * Update [Phing](https://github.com/phingofficial/phing)
-  * Extension improvements
-* Getting started guide for contributors
+* Extension improvement discussions
+* [Getting started guide](https://github.com/artefactual/atom/pull/2311) for contributors
 
 ### Next 
 

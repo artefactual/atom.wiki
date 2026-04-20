@@ -4,11 +4,12 @@ Artefactual maintainers and contributors report on current release work and refl
 
 From April 2026, meetings will remain open to all code contributors or potential code contributors. If you are interested in attending the meeting, please see the date and times below. You can join the meeting following the Zoom invite below:
 
-> Topic: Archivematica Community Development Meeting
+> Topic: AtoM Community Development Meeting
 >
 > Join Zoom Meeting: https://us02web.zoom.us/j/88075305589?pwd=MGQbbZCqJcyOXZrigvhyvLe3mQUKzT.1
 >
 >Meeting ID: 880 7530 5589
+>
 >Passcode: 280019
 
 If you have any questions about a community development meeting, please contact the Community Team at [contributors@artefactual.com](mailto:contributors@artefactual.com). 

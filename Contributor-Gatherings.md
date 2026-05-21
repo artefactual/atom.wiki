@@ -8,7 +8,7 @@ If you would like to attend a future Gathering, or get more information, please 
 
 ## Next Gathering
 
-TBC - May 2026
+Thursday, 18 June 2026 at 1:00pm UTC - [schedule available here](https://docs.google.com/document/d/1D6LFHKycv3G7W2p-T2fsqEMNa7hRskEUk4HFAw9olew/edit?usp=sharing)
 
 ## Previous Gatherings
 [November 2025](https://docs.google.com/document/d/1drPWoyPQjCwjEKbGpbUKxvzw3jKGje_emtw3iEoJEkA/edit?usp=sharing)

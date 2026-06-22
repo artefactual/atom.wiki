@@ -16,8 +16,6 @@ If you have any questions about a community development meeting, please contact 
 
 ## 2026 Meeting Schedule
 
-**Thursday, 18 June 2026 at 11.30am Eastern Time**
-
 **Thursday, 16 July 2026 at 11.30am Eastern Time**
 
 **Thursday, 20 August 2026 at 11.30am Eastern Time**
@@ -50,6 +48,8 @@ If you have any questions about a community development meeting, please contact 
 
 
 ## Past meeting minutes
+[2026-06-18](https://docs.google.com/document/d/1bKdl3ifwqCbk_89YS7p4luZ0tQDcUqj4ncULGU-XlsA/edit?usp=sharing)
+
 [2026-05-21](https://docs.google.com/document/d/1_bQ6DWKqNa07yeTNHSBinTvRLUjAFFE3lkCsLhKkITM/edit?usp=sharing)
 
 [2026-04-16](https://docs.google.com/document/d/1iTgFr4OK4WuUOjrO6Ftuk7MjdWFNme8WLXadyyg0NdE/edit?usp=sharing)

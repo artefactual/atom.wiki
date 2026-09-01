@@ -12,7 +12,7 @@ The [Next](https://github.com/artefactual/atom/wiki/AtoM-Roadmap/#next) section 
 The [Later](https://github.com/artefactual/atom/wiki/AtoM-Roadmap/#later) work characterises our long-term goals for AtoM. They are things we would like to tackle, but the research to better understand the problem has not been done. Sometimes the work in Later is broad in scope, ready to be broken into smaller, viable tasks. There is no time limit to things residing in the Later category. 
 
 # AtoM Roadmap
-_Updated: 16 June 2026_
+_Updated: 1 September 2026_
 
 ### Now
 
@@ -26,9 +26,6 @@ _Updated: 16 June 2026_
   * Update [Sass](https://sass-lang.com/)
   * Upgrade to latest Bootstrap 5 version
   * Update [Phing](https://github.com/phingofficial/phing)
-* Deployment improvement discussions
-* Extension improvement discussions
-* [Getting started guide](https://github.com/artefactual/atom/pull/2311) for contributors
 
 ### Next 
 

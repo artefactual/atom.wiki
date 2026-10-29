@@ -8,7 +8,7 @@ If you would like to attend a future Gathering, or get more information, please 
 
 ## Next Gathering
 
-TBC - November or December 2026
+We are taking a break for the rest of 2026. Stay tuned for 2027!
 
 ## Previous Gatherings
 [June 2026](https://docs.google.com/document/d/1hIx865AR8CJ7-jAj14XJKfCISqszf77u9lK8lcbHCbA/edit?usp=sharing)

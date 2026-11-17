@@ -2,7 +2,7 @@ We host monthly community development meetings on the third Thursday of the mont
 
 Artefactual maintainers and contributors report on current release work and reflect on the last month’s progress and challenges. Community contributors are given the opportunity to report on their in-progress issues and pull requests, receiving input from the Access to Memory (AtoM) maintainers. These meetings provide an opportunity to work closer together, ensuring effective communication and community contributions.
 
-From April 2026, meetings will remain open to all code contributors or potential code contributors. If you are interested in attending the meeting, please see the date and times below. You can join the meeting following the Zoom invite below:
+Meetings are open to all code contributors or potential code contributors. If you are interested in attending the meeting, please see the date and times below. You can join the meeting following the Zoom invite below:
 
 > Topic: AtoM Community Development Meeting
 >

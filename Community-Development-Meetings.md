@@ -16,7 +16,9 @@ If you have any questions about a community development meeting, please contact 
 
 ## 2026 Meeting Schedule
 
-**Thursday, 19 November 2026 at 11.30am Eastern Time**
+**Done for this year**
+
+Stay tuned for 2027.
 
 ### Meeting agenda
 
@@ -40,6 +42,8 @@ If you have any questions about a community development meeting, please contact 
 
 
 ## Past meeting minutes
+[2026-11-19](https://docs.google.com/document/d/1L1r9sbKKZJLreX7Gwn_DbdPwvwWjyMHo1zIqPI5mVrE/edit?usp=sharing)
+
 [2026-10-15](https://docs.google.com/document/d/14AZTdlpm2Qfodlu3VQQEWir1iFWc-UClKGtCWVyf3gQ/edit?usp=sharing)
 
 [2026-09-17](https://docs.google.com/document/d/18uDUWzpizcQI8LMi-ksPnFbiBhiGW7hQihK33bG9wfc/edit?usp=sharing)
